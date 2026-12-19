@@ -141657,7 +141657,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 2ca46ddbd0b727849b5de04c14aa7fff, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Script_1.Player1.Playermoment
+  m_EditorClassIdentifier: Assembly-CSharp::Script_1.Player1.PlayerMovement
   _moveSpeed: 5
   _animator: {fileID: 575240530}
 --- !u!1660057539 &9223372036854775807
